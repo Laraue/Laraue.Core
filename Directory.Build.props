@@ -6,7 +6,7 @@
     <PackageProjectUrl>https://github.com/win7user10/Laraue.Core</PackageProjectUrl>
     <!-- Designate all projects as non-package projects by default -->
     <IsPackable>false</IsPackable>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
@@ -15,9 +15,9 @@
   </PropertyGroup>
   
   <PropertyGroup>
-    <MicrosoftPackagesVersion>[10.0.0, 11)</MicrosoftPackagesVersion>
-    <MicrosoftEfCoreVersion>[10.0.0, 11)</MicrosoftEfCoreVersion>
-    <Linq2DbEfCoreVersion>[10.4.0, 11)</Linq2DbEfCoreVersion>
+    <MicrosoftPackagesVersion>[11.0.0, 12)</MicrosoftPackagesVersion>
+    <MicrosoftEfCoreVersion>[11.0.0, 12)</MicrosoftEfCoreVersion>
+    <Linq2DbEfCoreVersion>[11.0.0, 12)</Linq2DbEfCoreVersion>
     <AsyncKeyedLockVersion>[8.1.2, 9)</AsyncKeyedLockVersion>
     <XUnitAbstractionsVersion>[2.0.3, 3)</XUnitAbstractionsVersion>
   </PropertyGroup>

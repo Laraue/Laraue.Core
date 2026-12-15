@@ -3,7 +3,7 @@
     <PropertyGroup>
         <Description>Background services implementation stores state in DB using EFCore provider.</Description>
         <IsPackable>true</IsPackable>
-        <Version>10.8.0</Version>
+        <Version>11.0.0</Version>
     </PropertyGroup>
 
     <ItemGroup>
